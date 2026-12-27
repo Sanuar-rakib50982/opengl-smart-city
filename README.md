@@ -2,7 +2,7 @@
 
 An animated 2D city scene written in C++ with OpenGL and GLUT. Buses and cars drive in both directions, the sun crosses the sky and sets, and the city switches to night: the sky turns dark, the moon and stars come out, and windows and street lamps light up. You control the traffic with the keyboard and the sky with the mouse.
 
-Individual project for the Computer Graphics course at American International University-Bangladesh (AIUB), Fall 2025-26.
+Individual project for the Computer Graphics course at American International University-Bangladesh (AIUB).
 
 ![Animated demo](screenshots/demo.gif)
 
